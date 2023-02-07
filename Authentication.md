@@ -1,5 +1,3 @@
-# Authentication
-
 The purpose of authentication in LZQ is to enable the Player to associate games with stats and securely access those stats.
 
 Requirements:
