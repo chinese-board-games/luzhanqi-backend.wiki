@@ -1,3 +1,4 @@
+## UserSchema
 This Schema describes the record stored in DB (currently MongoDB).  
 
 The `UserSchema` in TypeScript:
