@@ -9,7 +9,7 @@ LZQ FE outsources authentication logic to Firebase, which enables email/password
 <img width="762" alt="Screenshot 2023-02-06 at 11 39 33 PM" src="https://user-images.githubusercontent.com/45278651/217149853-d1c64531-cde5-478e-9ae0-de352e22d206.png">  
 This diagram above illustrates how a user authenticates to get their User object from MongoDB.
 
-### Creating a User (lazy User creation)  
+### Creating a [User](https://github.com/chinese-board-games/luzhanqi-backend/wiki/User-Schema) (lazy User creation)  
 A Player authenticates via a modal in LZQ FE. Firebase processes the request. On success, Firebase returns a UID to LZQ FE. The player is now authenticated. If the Player attempts to access User data, LZQ FE makes a POST request to LZQ BE at `/users/:userId` (where userId is the UID), which calls `createUser` to create a User in MongoDB.  
 This User object is returned to the LZQ FE and the data is displayed to the Player.
 
